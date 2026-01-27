@@ -6,13 +6,10 @@ cursor = conn.cursor()
                                 # IF NOT EXISTS --> precaution if we rerun
 query2 = """   
     INSERT INTO cities (city, name)
-    VALUES ('Buffalo', 'Bills'),
+    VALUES 
         ('Denver', 'Broncos'),
         ('New England', 'Patriots'),
-        ('Houston', 'Texans'),
         ('Seattle', 'Seahawks'),
-        ('San Francisco', '49ers'),
-        ('Chicago', 'Bears'),
         ('Los Angeles', 'Rams')
     ;
 """
